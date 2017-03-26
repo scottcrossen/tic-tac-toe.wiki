@@ -7,7 +7,7 @@ All http requests will receive a response-body of the following form:
     board: [
              [1,0,2],
              [0,1,2],
-             [0,0,1],
+             [0,0,1]
            ],
     size: 3,
     turn: 1, /* designates players turn: 1 or 2. */
